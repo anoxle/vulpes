@@ -1,81 +1,117 @@
-[Official Page – Vulpes Discord Bot](https://anoxle.github.io/vulpes/)
 
-# Vulpes Discord Bot
-*Make more out of Discord.*
+<h1 align="center">Vulpes</h1>
+
+<p align="center">
+  <i>Make more out of Discord.</i>
+</p>
+
+<p align="center">
+  Free to use. Available across Discord.
+</p>
+
+<p align="center">
+  <a href="https://anoxle.github.io/vulpes/get-started"><strong>Add to Discord</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://anoxle.github.io/vulpes/">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://anoxle.github.io/vulpes/discord">Support Server</a>
+</p>
+
+---
 
 ## About
 
-**Vulpes** is a free, multipurpose Discord bot with commands for fun, convenience, and everyday use. It works in servers, group chats, and DMs — even in servers where it hasn't been added, provided you have the **Use External Apps** permission.
+Vulpes is a free, multipurpose Discord app with commands for fun, utilities, and everyday use.
 
-Vulpes maintains **98% uptime** and regularly receives new commands and features.
+Since Vulpes is a user-installable app, you only need to install it to your Discord account once. You can then use it almost anywhere on Discord without adding it to individual servers.
+
+- Works in servers, DMs, and group chats.
+- No server installation required.
+- Supports slash commands and context menus.
+- 98% uptime.
+- Regular updates and new commands.
+
+If a server has **Use External Apps** disabled, only you will be able to see the bot's responses.
 
 ## Featured Commands
 
-- **`/8ball`** — Ask the Magic 8-Ball a question and see what it says.
-  > AI-powered, with privacy in mind. No data collection.
+| Command | Description |
+| :--- | :--- |
+| `/8ball` | Ask the AI-powered Magic 8-Ball a question. |
+| `/react laugh` | React with anime GIFs. |
+| `/petpet` | Turn someone's avatar into an animated headpat GIF. |
+| `/imagine` | Generate an image from a text prompt. |
 
-- **`/react laugh`** — React with anime GIFs when words aren't enough.
-  > There are also **20+ other roleplay commands** to try.
-
-- **`/petpet`** — Turn a user's avatar into an animated GIF of them getting a headpat.
-
-- **`/translate`** — Translate text into any language supported by Google Translate.
+There are also over 20 roleplay and reaction commands to try. You can find the rest of the commands directly on Discord.
 
 ## Context Menu Commands
 
+These commands can be accessed directly from messages or user profiles.
+
 ### Message Commands
 
-- **Translate (En)** — Translate any message into English with a single click.
-  > Supports message content beyond plain text, including embeds, buttons, and attachments.
+| Command | Description |
+| :--- | :--- |
+| Recognize Song | Identify a song using Shazam. |
+| GIF it | Convert media into a GIF. |
 
-- **Translate (Personal)** — Translate a message into your preferred language.
-  > Set your language with `/language set`. Your preference is obfuscated before being saved and isn't shared.
+> [!NOTE]
+> All translation commands, including Translate (En), Translate (Personal), and `/translate`, are currently disabled due to Google's rate limits. This should be fixed soon.
 
 ### User Commands
 
-- **View Avatar** — View a user's avatar in an embed.
-- **View Banner** — View a user's profile banner in an embed.
+| Command | Description |
+| :--- | :--- |
+| View Avatar | View someone's avatar. |
+| View Banner | View someone's profile banner. |
 
-> Both commands use ephemeral responses, so only you can see the results.
-
-## Main Features
-
-- **Works across Discord** — Use Vulpes's commands in servers, group chats, and DMs, even without adding the bot to every server.
-
-- **Message and user context menus** — Access useful commands directly from messages and user profiles, without having to type everything out.
-
-- **Regular updates** — New commands and features are added over time.
+The results of both commands are only visible to you.
 
 ## Getting Started
 
-First, [**authorize Vulpes**](https://anoxle.github.io/vulpes/get-started).
+[Install Vulpes](https://anoxle.github.io/vulpes/get-started) and choose **Install for User** when asked.
 
-> When installing, select **Install for User**. Vulpes currently doesn't offer server-specific commands.
+Vulpes currently doesn't have any server-specific commands.
 
 ### Desktop
 
 1. Type `/` in the chat.
-2. Click the **Vulpes** icon (the fox).
-3. Browse the available commands or type one directly, such as `/8ball`.
+2. Click the Vulpes icon.
+3. Pick a command or search for one directly.
 
 ### Mobile
 
-1. Open the apps menu (the controller/shapes icon).
-2. Search for `Vulpes`.
-3. Select **Vulpes** under **Apps**.
-4. Pick a command or type one directly, such as `/sauce`.
+1. Open the apps menu next to the message box.
+2. Search for Vulpes and select it under **Apps**.
+3. Pick a command.
 
-## Terms of Service & Privacy Policy
+## Privacy & Terms
 
 - [Privacy Policy](https://anoxle.github.io/vulpes/privacy)
 - [Terms of Service](https://anoxle.github.io/vulpes/terms)
 
+## About This Repository
+
+This repository only contains the code for the Vulpes website. The bot itself is not open-source and will remain closed-source.
+
 ## Support & Feedback
 
-Have a suggestion, found a bug, or want to see a new command? Join the community server to share feedback and report issues.
+Found a bug, have a suggestion, or want to see a new command? Feel free to join the community server.
 
-[**Community Server**](http://anoxle.github.io/vulpes/discord)
+[Join the Community Server](https://anoxle.github.io/vulpes/discord)
 
 ---
 
-[![Website](https://img.shields.io/badge/Website-anoxle.github.io%2Fvulpes-blue?style=for-the-badge)](https://anoxle.github.io/vulpes) [![Authorize](https://img.shields.io/badge/Authorize-anoxle.github.io%2Fvulpes%2Fauthorize-red?style=for-the-badge)](https://anoxle.github.io/vulpes/get-started)
+<p align="center">
+  <strong>Vulpes</strong> — Make more out of Discord.
+</p>
+
+<p align="center">
+  <a href="https://anoxle.github.io/vulpes/">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://anoxle.github.io/vulpes/get-started">Installation</a>
+  &nbsp;·&nbsp;
+  <a href="https://anoxle.github.io/vulpes/privacy">Privacy</a>
+  &nbsp;·&nbsp;
+  <a href="https://anoxle.github.io/vulpes/terms">Terms</a>
+</p>
